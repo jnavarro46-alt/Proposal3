@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.streamlit/secrets.toml
+# Real business data must NEVER be committed (Data Privacy Act of 2012, RA 10173)
+data/
+real_data/
